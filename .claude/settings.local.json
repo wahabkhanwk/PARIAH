@@ -2,7 +2,9 @@
   "permissions": {
     "allow": [
       "Bash(export PARIAH_ALLOW_DEV_DEFAULTS=true PARIAH_DEFAULT_API_KEY=pariah-dev-key PARIAH_JWT_SECRET=dev-secret)",
-      "Bash(python -m pytest -q)"
+      "Bash(python -m pytest -q)",
+      "Bash(python -m pytest -q tests/test_ws_live.py tests/test_api_backend.py tests/test_report_generator.py)",
+      "Bash(npm run *)"
     ]
   }
 }
