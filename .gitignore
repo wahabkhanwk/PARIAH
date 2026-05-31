@@ -1,0 +1,23 @@
+# editor / agent state
+.opencode/
+.DS_Store
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# node / frontend
+node_modules/
+malware-sandbox/dashboard/dist/
+
+# secrets / env
+.env
+*.local
