@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PARIAH_ALLOW_DEV_DEFAULTS=true PARIAH_DEFAULT_API_KEY=pariah-dev-key PARIAH_JWT_SECRET=dev-secret)",
+      "Bash(python -m pytest -q)"
+    ]
+  }
+}
