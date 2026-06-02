@@ -65,7 +65,7 @@ cd malware-sandbox
 # one command brings up dashboard + API + worker + redis + minio + neo4j
 make up
 #   Dashboard : http://localhost:5173
-#   API docs  : http://localhost:8000/docs
+#   API docs  : http://localhost:8001/docs   (override with PARIAH_API_PORT)
 
 # build the per-sample engine images (wine_pe, gvisor_elf, ...)
 make engines
